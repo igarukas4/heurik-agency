@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Heurik Agency sedang menyiapkan layanan pembuatan website, pengembangan aplikasi web, dan integrasi WhatsApp Business.">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>Heurik Agency — Pengembangan Web dan Integrasi WhatsApp</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f4ed;
+      --ink: #20251f;
+      --muted: #4d564b;
+      --line: #d7dbce;
+      --accent: #d8eeaa;
+      font-family: system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); }
+    header, main, footer { width: min(100% - 3rem, 70rem); margin-inline: auto; }
+    header { padding: 1.5rem 0; border-bottom: 1px solid var(--line); font-weight: 750; }
+    main { padding-block: clamp(2.5rem, 7vw, 6rem) 3.5rem; }
+    .intro { max-width: 50rem; }
+    .status {
+      display: inline-block;
+      margin: 0 0 1.25rem;
+      padding: .3rem .75rem;
+      border-radius: 1rem;
+      background: var(--accent);
+      font-size: .875rem;
+      font-weight: 650;
+    }
+    h1, h2, h3, p { margin-block-start: 0; }
+    h1 {
+      margin-block-end: 1rem;
+      font-family: Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: .98;
+      letter-spacing: -.06em;
+    }
+    .intro > p:last-child { max-width: 36rem; font-size: 1.15rem; color: var(--muted); }
+    .services { margin-top: clamp(2.5rem, 6vw, 5rem); }
+    h2 { font-size: 1.25rem; }
+    .services ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: .75rem;
+    }
+    .services li { padding: 1.3rem; border: 1px solid var(--line); border-radius: .75rem; }
+    h3 { margin-bottom: .4rem; font-size: 1rem; }
+    .services p { margin-bottom: 0; color: var(--muted); }
+    footer a { color: var(--ink); text-underline-offset: .2em; }
+    footer { border-top: 1px solid var(--line); padding-block: 1.25rem 2rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>Heurik Agency</header>
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <p class="status">Dalam persiapan</p>
+      <h1 id="intro-title">Heurik Agency</h1>
+      <p>Agensi digital yang sedang menyiapkan layanan pengembangan web dan integrasi WhatsApp Business.</p>
+    </section>
+    <section class="services" aria-labelledby="services-title">
+      <h2 id="services-title">Layanan yang sedang disiapkan</h2>
+      <ul>
+        <li>
+          <h3>Pembuatan website</h3>
+          <p>Landing page dan situs profil usaha.</p>
+        </li>
+        <li>
+          <h3>Pengembangan aplikasi web</h3>
+          <p>Aplikasi berbasis web untuk kebutuhan operasional usaha.</p>
+        </li>
+        <li>
+          <h3>Integrasi WhatsApp Business</h3>
+          <p>Menghubungkan WhatsApp Business dengan CRM untuk mengelola percakapan pelanggan.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <h2>Kontak</h2>
+    <a href="mailto:matirons73@gmail.com">matirons73@gmail.com</a>
+  </footer>
+</body>
+</html>
